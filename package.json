@@ -1,0 +1,16 @@
+{
+  "name": "pearl-guide-ai",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "shared/types",
+    "backend/gateway",
+    "backend/user-service"
+  ],
+  "scripts": {
+    "build:shared": "npm run build -w shared/types"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

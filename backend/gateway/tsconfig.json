@@ -1,0 +1,9 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "ignoreDeprecations": "6.0",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist"
+  },
+  "include": ["src/**/*.ts"]
+}
