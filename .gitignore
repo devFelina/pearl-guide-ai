@@ -9,3 +9,6 @@ coverage/
 *.log
 secrets/*.json
 temp/
+
+.DS_Store
+backend/.DS_Store
